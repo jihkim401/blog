@@ -1,0 +1,13 @@
+{% comment %}
+사용법: {% include product.html name="제품명" price="가격대" pros="장점" cons="단점" link="제휴링크" %}
+수익화 꺼져 있으면 link는 무시되고 버튼이 표시되지 않음
+{% endcomment %}
+<div class="product">
+  <h3>{{ include.name }}</h3>
+  {% if include.price %}<p class="price">{{ include.price }}</p>{% endif %}
+  {% if include.pros %}<p><b>장점</b> {{ include.pros }}</p>{% endif %}
+  {% if include.cons %}<p><b>단점</b> {{ include.cons }}</p>{% endif %}
+  {% if site.monetization.enabled and include.link %}
+  <a class="buy" href="{{ include.link }}" rel="sponsored nofollow noopener" target="_blank">최저가 확인</a>
+  {% endif %}
+</div>

@@ -1,0 +1,4 @@
+{% comment %} 수익 링크 고지문. _config.yml monetization.enabled: true 일 때만 노출 {% endcomment %}
+{% if site.monetization.enabled and page.affiliate %}
+<p class="disclosure">{{ site.monetization.disclosure }}</p>
+{% endif %}

@@ -1,0 +1,19 @@
+title: "써보고 쓰는 리뷰"
+description: "직접 비교하고 정리한 생활용품·가전 리뷰와 구매 가이드"
+url: "https://jihkim401.github.io"
+baseurl: "/blog"
+lang: ko_KR
+timezone: Asia/Seoul
+author:
+  name: "jihkim401"
+permalink: /:year/:month/:slug/
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+# 수익화 스위치: 겸직 허가 전까지 반드시 false 유지
+monetization:
+  enabled: false
+  disclosure: "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+exclude: [README.md, Gemfile, Gemfile.lock]
